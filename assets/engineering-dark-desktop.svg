@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="226" viewBox="0 0 1000 226" role="img" aria-labelledby="title desc">
+<title id="title">Engineering, with perspective.</title><desc id="desc">Stew Alexander. Networks, infrastructure automation, and local AI. Decorative engineering linework.</desc>
+<rect width="1000" height="226" fill="#121c25"/><path d="M0 1H1000" stroke="#c9b887" stroke-width="2"/>
+<text x="42" y="40" fill="#bdc9cf" font-family="Arial, sans-serif" font-size="11" letter-spacing="1.6">NETWORKS / AUTOMATION / LOCAL AI</text>
+<g fill="#f1eee4" font-family="Georgia, 'Times New Roman', serif" font-size="51" letter-spacing="-1.1"><text x="42" y="104">Engineering,</text><text x="42" y="160">with perspective.</text></g>
+<path d="M42 192H107" stroke="#badbd4" stroke-width="3"/><g fill="none" stroke="#354650" stroke-width="1.3"><circle cx="830" cy="105" r="78"/><circle cx="830" cy="105" r="51"/><path d="M705 105H950M830 18V199M750 165L910 45"/></g><circle cx="868" cy="77" r="5" fill="#badbd4"/><path d="M868 77H942" stroke="#c9b887"/></svg>
